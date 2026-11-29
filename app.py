@@ -4,8 +4,7 @@ from nlp_logic import analyze_songs
 
 # 1. Page Configuration
 st.set_page_config(
-    page_title="Song & Lyric Analyzer" \
-    "ค้นหาเพลงและวิเคราะห์ภาษา",
+    page_title="Song & Lyric Analyzer",
     page_icon="🎵",
     layout="wide",
 )
@@ -138,6 +137,7 @@ with st.container(border=True):
   st.markdown(
       "ค้นหาบทเพลงที่ตรงใจและวิเคราะห์ความหมาย "
       "จัดทำโดย: **ชลกฤษ วัชรรัตนพล (รหัสนิสิต 6940050222)**"
+      "สามารถเลือกจำนวนเพลงและประเภทเพลงได้ที่การตั้งค่าด้านซ้านบน"
   )
 
 st.write("")
